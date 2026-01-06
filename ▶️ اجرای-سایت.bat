@@ -1,0 +1,6 @@
+@echo off
+echo Starting Next.js Server...
+echo Opening http://localhost:3002 ...
+start http://localhost:3002
+npm run dev
+pause
